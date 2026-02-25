@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 1170px;
+    height: auto;
+    margin: 0 auto;
+}
+.menu {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-size: 20px;
+
+}
+.item {
+    display: flex;
+    align-items: center;  
+    color: #333333; 
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px; 
+
+}
+
+.logo-acon {
+    width: 325px;
+    height: 70px;
+    top: 8px;
+    left: 103px;
+}
+
+
+.btn {
+    left: 1080px;
+    width: 205px;
+    height: 54px;
+    top: 15px;
+    border-radius: 9px;
+    background-color: #CB1D95;
+    background-color: #f32c6d;
+    border: white;
+    color: white;
+}
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
